@@ -25,6 +25,7 @@ const aiToolLinks = [
     { href: "/tahaky", label: "AI Asistent / Ťaháky" },
     { href: "/analyzer", label: "Headline Analyzátor" },
     { href: "/seo-analyzer", label: "Pokročilý SEO Audit" },
+    { href: "/forenzna-diagnostika", label: "Forenzná diagnostika" },
     { href: "/meta-generator", label: "Generátor Meta Popisov" },
     { href: "/semantic-analyzer", label: "Sémantický Analyzátor" },
     { href: "/image-generator", label: "Generátor Obrázkov" },
